@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApexGrid - Drivers</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <!-- js scripts here -->
+    <script src="/js/navbar.js" defer></script>
+    <script src="/js/drivers.js" defer></script>
+</head>
+
+<body data-page="drivers">
+    <main class="container">
+
+        <section class="section">
+            <div class="section-header">
+                <h1>Drivers</h1>
+                <div class="series-switch" role="group" aria-label="Series filter">
+                    <button class="series-option active" type="button" data-series="F1">F1</button>
+                    <button class="series-option" type="button" data-series="WEC">WEC</button>
+                </div>
+            </div>
+
+            <!-- starred drivers section -->
+            <div id="starred-section" class="starred-block" hidden>
+                <p>Starred Drivers</p>
+                <div id="starred-grid" class="driver-grid"></div>
+            </div>
+
+            <div id="all-drivers-grid" class="driver-grid">
+                <!-- all drivers here -->
+                <article class="driver-card" data-series="F1">
+                    <div>
+                        <h3 class="driver-name">Max Verstappen</h3>
+                        <p class="muted driver-meta">F1 - Red Bull Racing</p>
+                    </div>
+                    <button class="star-btn" type="button" aria-pressed="false">★</button>
+                </article>
+
+                <article class="driver-card" data-series="WEC">
+                    <div>
+                        <h3 class="driver-name">Robert Kubica</h3>
+                        <p class="muted driver-meta">FIA WEC - AF Corse Ferrari</p>
+                    </div>
+                    <button class="star-btn" type="button" aria-pressed="false">★</button>
+                </article>
+
+                <article class="driver-card" data-series="F1">
+                    <div>
+                        <h3 class="driver-name">Carlos Sainz</h3>
+                        <p class="muted driver-meta">F1 - Williams F1 Team</p>
+                    </div>
+                    <button class="star-btn" type="button" aria-pressed="false">★</button>
+                </article>
+
+                <article class="driver-card" data-series="F1">
+                    <div>
+                        <h3 class="driver-name">Fernando Alonso</h3>
+                        <p class="muted driver-meta">F1 - Aston Martin Racing</p>
+                    </div>
+                    <button class="star-btn" type="button" aria-pressed="false">★</button>
+                </article>
+
+                <article class="driver-card" data-series="WEC">
+                    <div>
+                        <h3 class="driver-name">Antonio Giovinazzi</h3>
+                        <p class="muted driver-meta">FIA WEC - Ferrari AF Corse</p>
+                    </div>
+                    <button class="star-btn" type="button" aria-pressed="false">★</button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>
