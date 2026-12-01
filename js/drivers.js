@@ -1,67 +1,60 @@
-function initDrivers() {
-    const switchEl = document.querySelector(".series-switch");
-    const allGrid = document.getElementById("all-drivers-grid");
-    const starredSection = document.getElementById("starred-section");
-    const starredGrid = document.getElementById("starred-grid");
+document.addEventListener("DOMContentLoaded", async () => {
+  const switchEl = document.querySelector(".series-switch");
+  const allGrid = document.getElementById("all-drivers-grid");
+  const starredSection = document.getElementById("starred-section");
+  const starredGrid = document.getElementById("starred-grid");
+  if (!switchEl || !allGrid) return;
 
-    if (!switchEl || !allGrid) return;
+  const starred = new Set(JSON.parse(localStorage.getItem("apexgrid_stars") || "[]"));
+  let drivers = JSON.parse(localStorage.getItem("apexgrid_drivers") || "[]");
+  let series = "F1";
 
-    const options = switchEl.querySelectorAll(".series-option");
-    const cards = allGrid.querySelectorAll(".driver-card");
+  const card = (d) => {
+    const label = d.series === "WEC" ? "FIA WEC" : d.series;
+    return `
+      <article class="driver-card" data-series="${d.series}">
+        <div>
+          <h3 class="driver-name">${d.name}</h3>
+          <p class="muted driver-meta">${label}${d.team ? ` - ${d.team}` : ""}</p>
+        </div>
+        <button class="star-btn" type="button" data-name="${d.name}" aria-pressed="${starred.has(d.name)}">★</button>
+      </article>`;
+  };
 
-    const STORAGE_KEY = "apexgrid_starred_drivers";
-    const starred = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+  const render = () => {
+    const favs = drivers.filter((d) => starred.has(d.name));
+    starredSection.hidden = !favs.length;
+    starredGrid.innerHTML = favs.map(card).join("");
+    allGrid.innerHTML = drivers.filter((d) => d.series === series).map(card).join("");
+  };
 
-    function renderStarred() {
-        starredGrid.innerHTML = "";
-
-        cards.forEach((card) => {
-            const name = card.querySelector(".driver-name").textContent.trim();
-            const isStarred = starred.has(name);
-            card.querySelector(".star-btn").setAttribute("aria-pressed", isStarred);
-
-            if (isStarred) {
-                const clone = card.cloneNode(true);
-                clone.hidden = false;
-                clone.querySelector(".star-btn").addEventListener("click", () => toggleStar(name));
-                starredGrid.appendChild(clone);
-            }
-        });
-
-        starredSection.hidden = starredGrid.children.length === 0;
+  document.addEventListener("click", (e) => {
+    const star = e.target.closest(".star-btn");
+    if (star) {
+      const { name } = star.dataset;
+      starred.has(name) ? starred.delete(name) : starred.add(name);
+      localStorage.setItem("apexgrid_stars", JSON.stringify([...starred]));
+      render();
     }
 
-    function toggleStar(name) {
-        starred.has(name) ? starred.delete(name) : starred.add(name);
-        localStorage.setItem(STORAGE_KEY, JSON.stringify([...starred]));
-        renderStarred();
+    const tab = e.target.closest(".series-option");
+    if (tab) {
+      series = tab.dataset.series;
+      switchEl.dataset.active = series;
+      switchEl.querySelectorAll(".series-option").forEach((b) => b.classList.toggle("active", b === tab));
+      render();
     }
+  });
 
-    function setSeries(series) {
-        switchEl.dataset.active = series;
-        options.forEach((btn) =>
-            btn.classList.toggle("active", btn.dataset.series === series)
-        );
-        cards.forEach((card) => {
-            card.hidden = card.dataset.series !== series;
-        });
-    }
+  if (drivers.length) render();
 
-    cards.forEach((card) => {
-        const name = card.querySelector(".driver-name").textContent.trim();
-        card.querySelector(".star-btn").addEventListener("click", () => toggleStar(name));
-    });
-
-    options.forEach((btn) => {
-        btn.addEventListener("click", () => setSeries(btn.dataset.series));
-    });
-
-    renderStarred();
-    setSeries("F1");
-}
-
-if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initDrivers);
-} else {
-    initDrivers();
-}
+  try {
+    const res = await fetch("/data/drivers.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    drivers = await res.json();
+    localStorage.setItem("apexgrid_drivers", JSON.stringify(drivers));
+    render();
+  } catch (err) {
+    console.error("Failed to load /data/drivers.json:", err);
+  }
+});

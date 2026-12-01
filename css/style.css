@@ -330,7 +330,7 @@ a {
 
 
 
-/* drivers page cards css*/
+/* drivers page cards */
 .driver-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
