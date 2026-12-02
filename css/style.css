@@ -1,19 +1,30 @@
 :root {
-  --bg: #f6f7f9;
-  --surface: #ffffff;
-  --surface-subtle: #eef1f5;
-  --border: #e1e5ec;
-  --text: #1c222b;
-  --muted: #647082;
-  --accent: #b83227;
-  --accent-soft: #faeae8;
-  --star: #c98a12;
-  --star-soft: #fdf5e4;
+  color-scheme: dark;
+  --bg: #0b0e14;
+  --surface: #121722;
+  --surface-2: #182030;
+  --surface-subtle: #182030;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #f3f5f8;
+  --muted: #9aa4b8;
+  --accent: #e10600;
+  --accent-soft: rgba(225, 6, 0, 0.16);
+  --star: #f5b935;
+  --star-soft: rgba(245, 185, 53, 0.16);
   --radius: 10px;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
 }
 
 body {
@@ -46,7 +57,7 @@ a {
   gap: 0.85rem;
   height: 58px;
   padding: 0 1.25rem;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(18, 23, 34, 0.88);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -103,7 +114,7 @@ a {
   position: fixed;
   inset: 0;
   z-index: 20;
-  background: rgba(28, 34, 43, 0.28);
+  background: rgba(0, 0, 0, 0.55);
   opacity: 0;
   transition: opacity 0.2s ease;
 }
@@ -212,6 +223,7 @@ a {
 .countdown-sub {
   margin: 0 0 0.45rem;
   font-size: 0.82rem;
+  color: var(--muted);
 }
 
 .countdown-clock {
@@ -269,6 +281,7 @@ a {
 
 .session-strip .muted {
   font-size: 0.82rem;
+  color: var(--muted);
 }
 
 .notify-btn {
@@ -276,13 +289,14 @@ a {
   height: 32px;
   border: 1px solid var(--border);
   border-radius: 8px;
-  background: var(--surface);
+  background: var(--surface-2);
+  color: var(--text);
   cursor: pointer;
 }
 
 .notify-btn[aria-pressed="true"] {
   background: var(--accent-soft);
-  border-color: #ebcbc8;
+  border-color: rgba(225, 6, 0, 0.5);
 }
 
 .schedule {
@@ -320,6 +334,7 @@ a {
 .event-card p {
   margin: 0.15rem 0 0;
   font-size: 0.8rem;
+  color: var(--muted);
 }
 
 .event-card[hidden],
@@ -363,6 +378,7 @@ a {
 .driver-meta {
   margin: 0.2rem 0 0;
   font-size: 0.82rem;
+  color: var(--muted);
 }
 
 .star-btn {
@@ -379,7 +395,7 @@ a {
 .star-btn[aria-pressed="true"] {
   color: var(--star);
   background: var(--star-soft);
-  border-color: #ecd092;
+  border-color: rgba(245, 185, 53, 0.45);
 }
 
 /* this is for the starred drivers in drivers page*/
@@ -395,10 +411,6 @@ a {
 
 .starred-block .day-date {
   margin-bottom: 0.55rem;
-}
-
-.star-btn[aria-pressed="true"] {
-  color: var(--accent-gold, #d99b26);
 }
 
 
@@ -489,7 +501,7 @@ a {
   background: var(--surface);
   color: var(--text);
   font-weight: 600;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
 }
 
 .standings-table {

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
+    "round": null,
+    "name": "Abu Dhabi Grand Prix",
+    "circuit": "Yas Marina Circuit",
+    "country": "United Arab Emirates",
+    "dateStart": "2026-12-04",
+    "dateEnd": "2026-12-06",
+    "series": "F1"
+  },
+  {
+    "id": "f314bacc-3fc8-48b1-a164-a3ff68ceb123",
+    "round": null,
+    "name": "Chinese Grand Prix",
+    "circuit": "Shanghai International Circuit",
+    "country": "China",
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-18",
+    "series": "F1"
+  },
+  {
+    "id": "dcb57878-d92c-4243-9bfc-a6116eefb686",
+    "round": null,
+    "name": "Miami Grand Prix",
+    "circuit": "Miami International Autodrome",
+    "country": "United States",
+    "dateStart": "2027-04-30",
+    "dateEnd": "2027-05-02",
+    "series": "F1"
+  },
+  {
+    "id": "0aaa06d5-f2a4-422d-82db-d4ec4aeecbad",
+    "round": null,
+    "name": "Canadian Grand Prix",
+    "circuit": "Circuit Gilles-Villeneuve",
+    "country": "Canada",
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23",
+    "series": "F1"
+  },
+  {
+    "id": "461ed1c0-2fda-4d4d-bd37-a505119a4a21",
+    "round": null,
+    "name": "Monaco Grand Prix",
+    "circuit": "Circuit de Monaco",
+    "country": "Monaco",
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06",
+    "series": "F1"
+  },
+  {
+    "id": "72057ff0-7049-4c6d-97cc-732dcf9b1939",
+    "round": null,
+    "name": "Portuguese Grand Prix",
+    "circuit": "Autódromo Internacional do Algarve",
+    "country": "Portugal",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "series": "F1"
+  },
+  {
+    "id": "7266d458-711a-4934-9c09-c2c5bb2c29ab",
+    "round": null,
+    "name": "British Grand Prix",
+    "circuit": "Silverstone Circuit",
+    "country": "United Kingdom",
+    "dateStart": "2027-07-02",
+    "dateEnd": "2027-07-04",
+    "series": "F1"
+  },
+  {
+    "id": "e961df19-7e28-4687-a8c9-e3326da24e1a",
+    "round": null,
+    "name": "Austrian Grand Prix",
+    "circuit": "Red Bull Ring",
+    "country": "Austria",
+    "dateStart": "2027-07-09",
+    "dateEnd": "2027-07-11",
+    "series": "F1"
+  },
+  {
+    "id": "cc3b0164-fe04-4424-8eab-f11e523e558e",
+    "round": null,
+    "name": "Belgian Grand Prix",
+    "circuit": "Circuit de Spa-Francorchamps",
+    "country": "Belgium",
+    "dateStart": "2027-07-23",
+    "dateEnd": "2027-07-25",
+    "series": "F1"
+  },
+  {
+    "id": "306523b6-4c0c-4bfa-a160-2a8e781ce883",
+    "round": null,
+    "name": "Hungarian Grand Prix",
+    "circuit": "Hungaroring",
+    "country": "Hungary",
+    "dateStart": "2027-07-30",
+    "dateEnd": "2027-08-01",
+    "series": "F1"
+  },
+  {
+    "id": "5fecb60b-e760-47be-98c6-ccf96e32cc38",
+    "round": null,
+    "name": "Italian Grand Prix",
+    "circuit": "Autodromo Nazionale Monza",
+    "country": "Italy",
+    "dateStart": "2027-09-03",
+    "dateEnd": "2027-09-05",
+    "series": "F1"
+  },
+  {
+    "id": "f24848c6-9291-4da9-92dc-0c3318d2488c",
+    "round": null,
+    "name": "Spanish Grand Prix",
+    "circuit": "Madring",
+    "country": "Spain",
+    "dateStart": "2027-09-10",
+    "dateEnd": "2027-09-12",
+    "series": "F1"
+  },
+  {
+    "id": "2a2e8fca-9533-4753-8f2f-cad9684ebf8d",
+    "round": null,
+    "name": "Azerbaijan Grand Prix",
+    "circuit": "Baku City Circuit",
+    "country": "Azerbaijan",
+    "dateStart": "2027-09-24",
+    "dateEnd": "2027-09-26",
+    "series": "F1"
+  },
+  {
+    "id": "c7a21e21-e61a-494b-bc5f-b2e2eb371024",
+    "round": null,
+    "name": "Turkish Grand Prix",
+    "circuit": "Intercity Istanbul Park",
+    "country": "Turkey",
+    "dateStart": "2027-10-01",
+    "dateEnd": "2027-10-03",
+    "series": "F1"
+  },
+  {
+    "id": "cedf10f2-3794-4d3a-9ea7-03ca0d4cef03",
+    "round": null,
+    "name": "Singapore Grand Prix",
+    "circuit": "Marina Bay Street Circuit",
+    "country": "Singapore",
+    "dateStart": "2027-10-08",
+    "dateEnd": "2027-10-10",
+    "series": "F1"
+  },
+  {
+    "id": "423a160e-93e7-43b0-91eb-6183c4719431",
+    "round": null,
+    "name": "United States Grand Prix",
+    "circuit": "Circuit of The Americas",
+    "country": "United States",
+    "dateStart": "2027-10-22",
+    "dateEnd": "2027-10-24",
+    "series": "F1"
+  },
+  {
+    "id": "9735c3b6-9cb3-4900-9d1e-1b4dd8367669",
+    "round": null,
+    "name": "Mexican Grand Prix",
+    "circuit": "Autódromo Hermanos Rodríguez",
+    "country": "Mexico",
+    "dateStart": "2027-10-29",
+    "dateEnd": "2027-10-31",
+    "series": "F1"
+  },
+  {
+    "id": "bdca954e-bcf4-48ea-a1af-2fff4167d466",
+    "round": null,
+    "name": "São Paulo Grand Prix",
+    "circuit": "Autódromo José Carlos Pace",
+    "country": "Brazil",
+    "dateStart": "2027-11-05",
+    "dateEnd": "2027-11-07",
+    "series": "F1"
+  },
+  {
+    "id": "b1c4d476-4cf2-4189-81f7-12aeca9e9301",
+    "round": null,
+    "name": "Las Vegas Grand Prix",
+    "circuit": "Las Vegas Strip Circuit",
+    "country": "United States",
+    "dateStart": "2027-11-18",
+    "dateEnd": "2027-11-20",
+    "series": "F1"
+  },
+  {
+    "id": "23b06004-9299-4dfc-9e34-45ff389e6f9f",
+    "round": null,
+    "name": "Qatar Grand Prix",
+    "circuit": "Lusail International Circuit",
+    "country": "Qatar",
+    "dateStart": "2027-12-03",
+    "dateEnd": "2027-12-05",
+    "series": "F1"
+  },
+  {
+    "id": "c236dd00-3fee-4a53-b523-7728980dc6b5",
+    "round": null,
+    "name": "Abu Dhabi Grand Prix",
+    "circuit": "Yas Marina Circuit",
+    "country": "United Arab Emirates",
+    "dateStart": "2027-12-10",
+    "dateEnd": "2027-12-12",
+    "series": "F1"
+  }
+]
