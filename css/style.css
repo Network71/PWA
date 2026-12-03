@@ -13,6 +13,7 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  border-radius: 0;
 }
 
 body {
@@ -41,7 +42,6 @@ a {
 .driver-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
 }
 
 .countdown-sub,
@@ -77,7 +77,6 @@ a {
   padding: 0;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 8px;
   color: var(--text);
   font-size: 1.1rem;
   line-height: 1;
@@ -145,7 +144,6 @@ a {
 
 .drawer-link {
   padding: 0.65rem 0.8rem;
-  border-radius: 8px;
   color: var(--muted);
   font-size: 0.95rem;
   font-weight: 500;
@@ -239,7 +237,6 @@ a {
   padding: 0.65rem 0.85rem;
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: 8px;
   font-size: 0.9rem;
 }
 
@@ -309,7 +306,6 @@ a {
   padding: 3px;
   background: var(--surface-2);
   border: 1px solid var(--border);
-  border-radius: 999px;
 }
 
 .series-switch::before {
@@ -321,7 +317,6 @@ a {
   width: calc(50% - 3px);
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 999px;
   transition: transform 0.2s ease;
 }
 
@@ -334,7 +329,6 @@ a {
   z-index: 1;
   padding: 0.3rem 0.95rem;
   border: 0;
-  border-radius: 999px;
   background: transparent;
   color: var(--muted);
   font-family: inherit;
@@ -375,7 +369,6 @@ a {
   background: transparent;
   border: 0;
   padding: 0.35rem 0.7rem;
-  border-radius: 6px;
   font: inherit;
   font-size: 0.85rem;
   font-weight: 500;
@@ -395,7 +388,6 @@ a {
   border-collapse: collapse;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
   overflow: hidden;
   font-size: 0.9rem;
 }
