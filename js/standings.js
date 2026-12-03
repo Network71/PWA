@@ -1,7 +1,7 @@
 //references
-const seriesSwitch = document.querySelector(".series-switch");
-const tables = document.querySelectorAll(".standings-table");
-const tabGroups = document.querySelectorAll(".sub-tabs");
+const seriesSwitch = document.querySelector(".seriesSwitch");
+const tables = document.querySelectorAll(".standingsTable");
+const tabGroups = document.querySelectorAll(".subTabs");
 
 //only show one table at a time
 function showTable(tableName) {
@@ -21,7 +21,7 @@ function setSeries(series) {
 
     //show table
     if (isMatch) {
-      const activeTab = group.querySelector(".sub-tab.active") || group.querySelector(".sub-tab");
+      const activeTab = group.querySelector(".subTab.active") || group.querySelector(".subTab");
       showTable(activeTab.dataset.board);
     }
   }
@@ -29,14 +29,14 @@ function setSeries(series) {
 
 //listen for clicks anywhere
 document.addEventListener("click", (event) => {
-  const seriesButton = event.target.closest(".series-option"); //check if series button clicked
+  const seriesButton = event.target.closest(".seriesOption"); //check if series button clicked
   if (seriesButton) {
     setSeries(seriesButton.dataset.series);
   }
 
-  const subTab = event.target.closest(".sub-tab"); //check if subtab button clicked
+  const subTab = event.target.closest(".subTab"); //check if subtab button clicked
   if (subTab) {
-    const sTabs = subTab.parentElement.querySelectorAll(".sub-tab");
+    const sTabs = subTab.parentElement.querySelectorAll(".subTab");
     for (const tab of sTabs) {
       tab.classList.toggle("active", tab === subTab);
     }
@@ -46,12 +46,11 @@ document.addEventListener("click", (event) => {
 
 //render html rows
 function renderRows(tableName, htmlRows) {
-  const tbody = document.querySelector(`.standings-table[data-board="${tableName}"] tbody`)
+  const tbody = document.querySelector(`.standingsTable[data-board="${tableName}"] tbody`)
   if (tbody) {
     tbody.innerHTML = htmlRows.join("");
   }
 }
-
 
 setSeries("F1"); //start with f1
 

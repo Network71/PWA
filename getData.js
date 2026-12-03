@@ -85,6 +85,14 @@ async function getEvents(series, path) {
     }));
 }
 
+
+async function getSessionDates() {
+  const { body } = await request("https://api.ocblacktop.com/v1/formula1/standings/drivers", { headers });
+  const list = await body.json();
+
+}
+
+
 //get all data once
 const [f1, f1Teams, wecClasses, f1Events, wecEvents] = await Promise.all([
   getF1(),

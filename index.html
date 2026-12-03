@@ -14,34 +14,36 @@
 <body data-page="home">
     <main class="container">
         <!-- countdonw cards for all 3 events-->
-        <section class="section" aria-labelledby="countdowns-heading">
-            <div class="countdown-row" role="group" aria-label="Session and event countdowns">
-                <article class="card countdown-tile">
-                    <span class="badge">Next Overall Event</span>
-                    <h3 class="countdown-title">Abu Dhabi GP</h3>
-                    <p class="muted countdown-sub">F1: Yas Marina Circuit</p>
-                    <p class="countdown-clock">04<span>d</span> 12<span>h</span> 28<span>m</span> 45<span>s</span></p>
+        <section class="section">
+            <div class="countdownRow" role="group">
+
+                <article class="card countdownTile" data-countdown="event">
+                    <h2 class="countdownTitle">Next Overall Event</h2>
+                    <h3 class="raceTitle">Loading...</h3>
+                    <p class="muted countdownSub"></p>
+                    <p class="countdownClock">00<span>d</span> 00<span>h</span> 00<span>m</span> 00<span>s</span></p>
                 </article>
 
-                <article class="card countdown-tile">
-                    <span class="badge">Next Overall Session</span>
-                    <h3 class="countdown-title">Abu Dhabi GP: Practice 1</h3>
-                    <p class="muted countdown-sub">F1: Yas Marina Circuit</p>
-                    <p class="countdown-clock">00<span>d</span> 03<span>h</span> 19<span>m</span> 09<span>s</span></p>
+                <article class="card countdownTile" data-countdown="session">
+                    <h2 class="countdownTitle">Next Overall Session</h2>
+                    <h3 class="raceTitle">Loading...</h3>
+                    <p class="muted countdownSub"></p>
+                    <p class="countdownClock">00<span>d</span> 00<span>h</span> 00<span>m</span> 00<span>s</span></p>
                 </article>
 
-                <article class="card countdown-tile">
-                    <span class="badge">Favourite Event</span>
-                    <h3 class="countdown-title">24 Hours of Le Mans</h3>
-                    <p class="muted countdown-sub">FIA WEC: LE MANS</p>
-                    <p class="countdown-clock">196<span>d</span> 08<span>h</span> 54<span>m</span> 12<span>s</span></p>
+                <article class="card countdownTile" data-countdown="favourite">
+                    <h2 class="countdownTitle">Favourite Event</h2>
+                    <h3 class="raceTitle">24 Hours of Le Mans</h3>
+                    <p class="muted countdownSub">FIA WEC: LE MANS</p>
+                    <p class="countdownClock">196<span>d</span> 08<span>h</span> 54<span>m</span> 12<span>s</span></p>
                 </article>
+
             </div>
         </section>
 
         <!-- main card for combined calendar -->
-        <div class="section-header">
-            <h2 id="calendar-heading">Combined Calendar</h2>
+        <div class="calendarList">
+            <h2 id="calendarHeading">Combined Calendar</h2>
         </div>
         <div class="schedule"></div>
     </main>
