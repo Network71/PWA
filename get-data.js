@@ -101,7 +101,7 @@ const calendar = [...f1Events, ...wecEvents].sort((a, b) =>
 
 await fs.mkdir("data", { recursive: true });
 
-//temporary will write to db instead
+//temporary, will write to db instead
 //for DRIVERS
 await fs.writeFile(
   "data/drivers.json",
